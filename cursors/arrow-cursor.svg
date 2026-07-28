@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" shape-rendering="geometricPrecision">
+  <title>Arrow cursor</title>
+  <defs>
+    <filter id="sh" x="-25%" y="-25%" width="160%" height="160%">
+      <feDropShadow dx="2.0" dy="3.0" stdDeviation="4.00" flood-opacity="0.28"/>
+    </filter>
+    <clipPath id="c"><path d="M52.82,23.68 A24.00,24.00 0 0 0 22.41,54.00 L77.34,219.60 A23.88,23.88 0 0 0 122.85,219.10 L141.18,159.38 A24.00,24.00 0 0 1 156.48,143.67 L215.67,123.76 A24.00,24.00 0 0 0 215.65,78.26 Z"/></clipPath>
+  </defs>
+  <g filter="url(#sh)">
+    <path d="M52.82,23.68 A24.00,24.00 0 0 0 22.41,54.00 L77.34,219.60 A23.88,23.88 0 0 0 122.85,219.10 L141.18,159.38 A24.00,24.00 0 0 1 156.48,143.67 L215.67,123.76 A24.00,24.00 0 0 0 215.65,78.26 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16.00" stroke-linejoin="round"/>
+    <path d="M52.82,23.68 A24.00,24.00 0 0 0 22.41,54.00 L77.34,219.60 A23.88,23.88 0 0 0 122.85,219.10 L141.18,159.38 A24.00,24.00 0 0 1 156.48,143.67 L215.67,123.76 A24.00,24.00 0 0 0 215.65,78.26 Z" fill="#C10101"/>
+  </g>
+</svg>
